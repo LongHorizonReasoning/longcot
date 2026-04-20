@@ -233,13 +233,12 @@ def _compare_components(expected_parts: list[str], predicted_parts: list[str]) -
     if len(expected_parts) != len(predicted_parts):
         return "mismatch"
 
-    if any(_component_is_textual(part) for part in expected_parts + predicted_parts):
-        return "textual"
+    has_textual = any(_component_is_textual(part) for part in expected_parts + predicted_parts)
 
     for expected_part, predicted_part in zip(expected_parts, predicted_parts):
         status = _compare_component(expected_part, predicted_part)
         if status != "match":
-            return status
+            return "textual" if has_textual else status
     return "match"
 
 
