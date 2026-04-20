@@ -70,7 +70,10 @@ def load_questions(
             for q in data.get("questions", []):
                 if "prompt" not in q:
                     continue
-                questions.append(q)
+                question = dict(q)
+                question["domain"] = dom
+                question["difficulty"] = diff
+                questions.append(question)
     if not questions:
         raise ValueError(f"No questions found for domain={domain!r}, difficulty={difficulty!r}")
     if max_questions is not None:
@@ -128,6 +131,8 @@ def call_one(
 ) -> Dict[str, Any]:
     """Call the provider for a single question and return a result dict."""
     qid = question.get("question_id", "unknown")
+    domain = question.get("domain")
+    difficulty = question.get("difficulty")
     prompt = question["prompt"]
 
     resp, errors, attempts = call_with_retry(
@@ -141,6 +146,8 @@ def call_one(
     if resp is None:
         return {
             "question_id": qid,
+            "domain": domain,
+            "difficulty": difficulty,
             "successful": False,
             "attempts": attempts,
             "errors": errors,
@@ -148,6 +155,8 @@ def call_one(
 
     result = {
         "question_id": qid,
+        "domain": domain,
+        "difficulty": difficulty,
         "successful": True,
         "attempts": attempts,
         "response_text": resp.content,

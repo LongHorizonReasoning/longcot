@@ -14,7 +14,7 @@ import json
 import os
 import sys
 from pathlib import Path
-from typing import Any, Dict
+from typing import Any, Dict, Tuple
 
 REPO_ROOT = Path(__file__).resolve().parent
 DATA_DIR = REPO_ROOT / "src" / "data"
@@ -57,9 +57,13 @@ DIFFICULTIES = ("easy", "medium", "hard")
 # Question loading
 # ---------------------------------------------------------------------------
 
-def load_all_questions() -> Dict[str, Question]:
-    """Load every question from src/data/ into a {question_id: Question} lookup."""
-    questions: Dict[str, Question] = {}
+QuestionKey = Tuple[str, str, str]
+
+
+def load_all_questions() -> Dict[QuestionKey, Question]:
+    """Load every shipped question into a {(domain, difficulty, question_id): Question} lookup."""
+    questions: Dict[QuestionKey, Question] = {}
+    seen_question_ids: dict[str, QuestionKey] = {}
     for domain in DOMAINS:
         domain_dir = DATA_DIR / domain
         if not domain_dir.is_dir():
@@ -72,7 +76,14 @@ def load_all_questions() -> Dict[str, Question]:
                 data = json.load(f)
             for q in data.get("questions", []):
                 qid = str(q["question_id"])
-                questions[qid] = Question(
+                key = (domain, diff, qid)
+                if qid in seen_question_ids:
+                    prev = seen_question_ids[qid]
+                    raise ValueError(
+                        f"Duplicate question_id {qid!r} found in {prev[0]}/{prev[1]} and {domain}/{diff}"
+                    )
+                seen_question_ids[qid] = key
+                questions[key] = Question(
                     question_id=qid,
                     domain=domain,
                     difficulty=diff,
@@ -108,23 +119,47 @@ def evaluate(
     details: list[Dict[str, Any]] = []
 
     for resp in responses:
-        qid = resp.get("question_id", "unknown")
+        qid = str(resp.get("question_id", "unknown"))
+        domain = resp.get("domain")
+        difficulty = resp.get("difficulty")
         successful = resp.get("successful", False)
+
+        if not isinstance(domain, str) or not isinstance(difficulty, str):
+            raise ValueError(
+                "Each response row must include string fields 'domain' and 'difficulty'."
+            )
 
         # Category 1: API / submission failure
         if not successful:
             failed += 1
-            details.append({"question_id": qid, "status": "failed"})
+            details.append(
+                {
+                    "question_id": qid,
+                    "domain": domain,
+                    "difficulty": difficulty,
+                    "status": "failed",
+                }
+            )
             continue
 
         response_text = resp.get("response_text", "")
 
         # Look up the question for verification
-        question = questions.get(qid)
+        question = questions.get((domain, difficulty, qid))
         if question is None:
-            print(f"  Warning: question_id {qid!r} not found in data, counting as failed")
+            print(
+                f"  Warning: question_id {qid!r} not found in {domain}/{difficulty}, counting as failed"
+            )
             failed += 1
-            details.append({"question_id": qid, "status": "failed", "reason": "missing_question"})
+            details.append(
+                {
+                    "question_id": qid,
+                    "domain": domain,
+                    "difficulty": difficulty,
+                    "status": "failed",
+                    "reason": "missing_question",
+                }
+            )
             continue
 
         # Formatting check: missing `solution =` is counted, but verification still runs.
@@ -137,7 +172,13 @@ def evaluate(
             is_correct = verify(question, response_text, options=verify_options)
         except Exception as e:
             incorrect += 1
-            detail = {"question_id": qid, "status": "incorrect", "error": str(e)[:200]}
+            detail = {
+                "question_id": qid,
+                "domain": domain,
+                "difficulty": difficulty,
+                "status": "incorrect",
+                "error": str(e)[:200],
+            }
             if has_wrong_formatting:
                 detail["wrong_formatting"] = True
             details.append(detail)
@@ -145,13 +186,23 @@ def evaluate(
 
         if is_correct:
             correct += 1
-            detail = {"question_id": qid, "status": "correct"}
+            detail = {
+                "question_id": qid,
+                "domain": domain,
+                "difficulty": difficulty,
+                "status": "correct",
+            }
             if has_wrong_formatting:
                 detail["wrong_formatting"] = True
             details.append(detail)
         else:
             incorrect += 1
-            detail = {"question_id": qid, "status": "incorrect"}
+            detail = {
+                "question_id": qid,
+                "domain": domain,
+                "difficulty": difficulty,
+                "status": "incorrect",
+            }
             if has_wrong_formatting:
                 detail["wrong_formatting"] = True
             details.append(detail)
