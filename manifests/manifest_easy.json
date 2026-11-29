@@ -1,0 +1,2098 @@
+{
+  "split": "easy",
+  "total_graphs": 102,
+  "unique_graphs": 82,
+  "twin_groups": 20,
+  "entries": [
+    {
+      "question_id": "backtracking_easy_1",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_easy_1",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_easy_1"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0013@node_12"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_easy_2",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_easy_2",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_easy_2"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:bt_easy_2_pr8"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_easy_3",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_easy_3",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_easy_3"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_easy_4",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_easy_4",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_easy_4"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0039@node_2",
+        "source_patch:magnetic_cars@node_21",
+        "graph_patch:bt_easy_4_pr8"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_easy_5",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_easy_5",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_easy_5"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:bt_easy_5_pr8"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_easy_6",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_easy_6",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_easy_6"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_easy_7",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_easy_7",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_easy_7"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:bt_easy_7_pr8"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_easy_8",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_easy_8",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_easy_8"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:ideal_company_male_students@node_5",
+        "source_patch:magnetic_cars@node_7",
+        "source_patch:S0956@node_23",
+        "graph_patch:bt_easy_8_pr8"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_easy_9",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_easy_9",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_easy_9"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:bt_easy_9_pr8"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_easy_10",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_easy_10",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_easy_10"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:ideal_company_male_students@node_0",
+        "source_patch:S0395@node_3",
+        "source_patch:f_x_0_gt_zero@node_13",
+        "graph_patch:bt_easy_10_pr8"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_easy_11",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_easy_11",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_easy_11"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0120@node_2",
+        "source_patch:S0039@node_4",
+        "source_patch:S0249@node_14",
+        "source_patch:f_x_0_gt_zero@node_18",
+        "graph_patch:bt_easy_11_pr8"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_easy_12",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_easy_12",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_easy_12"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:bt_easy_12_pr8"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_easy_13",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_easy_13",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_easy_13"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:bt_easy_13_pr8"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_easy_14",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_easy_14",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_easy_14"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:bt_easy_14_pr8"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_easy_15",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_easy_15",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_easy_15"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:f_x_0_gt_zero@node_8",
+        "source_patch:S0249@node_24",
+        "graph_patch:bt_easy_15_pr8"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_easy_16",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_easy_16",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_easy_16"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_easy_17",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_easy_17",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_easy_17"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0956@node_7",
+        "source_patch:MH_0084@node_10",
+        "graph_patch:bt_easy_17_pr8"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_easy_18",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_easy_18",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_easy_18"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:bt_easy_18_pr8"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_easy_19",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_easy_19",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_easy_19"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:bt_easy_19_pr8"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_easy_20",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_easy_20",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_easy_20"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "conditional_easy_1",
+      "template": "conditional",
+      "unique_graph_id": "conditional_easy_1",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "conditional_easy_1"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:cond_easy_1_fixes",
+        "graph_patch:cond_easy_1_pass2"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "conditional_easy_2",
+      "template": "conditional",
+      "unique_graph_id": "conditional_easy_2",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "conditional_easy_2"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:coeff_63_fact_repr_cond_easy_2"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "conditional_easy_3",
+      "template": "conditional",
+      "unique_graph_id": "conditional_easy_3",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "conditional_easy_3"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:cond_easy_3_fixes"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "conditional_easy_4",
+      "template": "conditional",
+      "unique_graph_id": "conditional_easy_4",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "conditional_easy_4"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:cond_easy_4_fixes"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "conditional_easy_5",
+      "template": "conditional",
+      "unique_graph_id": "conditional_easy_5",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "conditional_easy_5"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0618@node_8",
+        "graph_patch:cond_easy_5_fixes",
+        "graph_patch:cond_easy_5_pass2"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "conditional_easy_6",
+      "template": "conditional",
+      "unique_graph_id": "conditional_easy_6",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "conditional_easy_6"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:cond_easy_6_father_balance"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "conditional_easy_7",
+      "template": "conditional",
+      "unique_graph_id": "conditional_easy_7",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "conditional_easy_7"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_ORD_QUAD_DIV_SQUARE@node_8",
+        "graph_patch:cond_easy_7_node5_6"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "conditional_easy_8",
+      "template": "conditional",
+      "unique_graph_id": "conditional_easy_8",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "conditional_easy_8"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:cond_easy_8_fixes"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "conditional_easy_9",
+      "template": "conditional",
+      "unique_graph_id": "conditional_easy_9",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "conditional_easy_9"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:cond_easy_9_fixes"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "conditional_easy_10",
+      "template": "conditional",
+      "unique_graph_id": "conditional_easy_10",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "conditional_easy_10"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:cond_easy_10_fixes"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "conditional_easy_11",
+      "template": "conditional",
+      "unique_graph_id": "conditional_easy_11",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "conditional_easy_11"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_ORD_QUAD_DIV_SQUARE@node_0",
+        "graph_patch:cond_easy_11_node7_fix"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "conditional_easy_12",
+      "template": "conditional",
+      "unique_graph_id": "conditional_easy_12",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "conditional_easy_12"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:cond_easy_12_pr8_restore_main",
+        "graph_patch:cond_easy_12_pass2"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "conditional_easy_13",
+      "template": "conditional",
+      "unique_graph_id": "conditional_easy_13",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "conditional_easy_13"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:cond_easy_13_fixes"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "conditional_easy_14",
+      "template": "conditional",
+      "unique_graph_id": "conditional_easy_14",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "conditional_easy_14"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:cond_easy_14_fixes"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "conditional_easy_15",
+      "template": "conditional",
+      "unique_graph_id": "conditional_easy_15",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "conditional_easy_15"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:cond_easy_15_fixes"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "conditional_easy_16",
+      "template": "conditional",
+      "unique_graph_id": "conditional_easy_16",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "conditional_easy_16"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:coeff_63_fact_repr_cond_easy_16"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "conditional_easy_17",
+      "template": "conditional",
+      "unique_graph_id": "conditional_easy_17",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "conditional_easy_17"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "mechanical:positive_pairs_increasing_a",
+        "graph_patch:cond_easy_17_node14_fix"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "conditional_easy_18",
+      "template": "conditional",
+      "unique_graph_id": "conditional_easy_18",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "conditional_easy_18"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0084@node_17",
+        "graph_patch:cond_easy_18_fixes"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "conditional_easy_19",
+      "template": "conditional",
+      "unique_graph_id": "conditional_easy_19",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "conditional_easy_19"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:cond_easy_19_fixes"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "conditional_easy_20",
+      "template": "conditional",
+      "unique_graph_id": "conditional_easy_20",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "conditional_easy_20"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "mechanical:cab_angles_increasing",
+        "graph_patch:cond_easy_20_fixes"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_easy_1",
+      "template": "dag",
+      "unique_graph_id": "dag_easy_1",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_easy_1",
+        "dag_first_easy_1"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0656@node_9",
+        "graph_patch:twin_fix_dag_1_dag_easy_1"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_easy_1",
+      "template": "dag_first",
+      "unique_graph_id": "dag_easy_1",
+      "is_twin": true,
+      "twin_of": "dag_easy_1",
+      "twin_group": [
+        "dag_easy_1",
+        "dag_first_easy_1"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0656@node_9",
+        "graph_patch:twin_fix_dag_1_dag_first_easy_1"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_easy_2",
+      "template": "dag",
+      "unique_graph_id": "dag_easy_2",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_easy_2",
+        "dag_first_easy_2"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_easy_2",
+      "template": "dag_first",
+      "unique_graph_id": "dag_easy_2",
+      "is_twin": true,
+      "twin_of": "dag_easy_2",
+      "twin_group": [
+        "dag_easy_2",
+        "dag_first_easy_2"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_easy_3",
+      "template": "dag",
+      "unique_graph_id": "dag_easy_3",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_easy_3",
+        "dag_first_easy_3"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_easy_3",
+      "template": "dag_first",
+      "unique_graph_id": "dag_easy_3",
+      "is_twin": true,
+      "twin_of": "dag_easy_3",
+      "twin_group": [
+        "dag_easy_3",
+        "dag_first_easy_3"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_easy_4",
+      "template": "dag",
+      "unique_graph_id": "dag_easy_4",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_easy_4",
+        "dag_first_easy_4"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_ORD_DIFF_SQUARES@node_1",
+        "graph_patch:twin_fix_dag_4_dag_easy_4"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_easy_4",
+      "template": "dag_first",
+      "unique_graph_id": "dag_easy_4",
+      "is_twin": true,
+      "twin_of": "dag_easy_4",
+      "twin_group": [
+        "dag_easy_4",
+        "dag_first_easy_4"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_ORD_DIFF_SQUARES@node_1",
+        "graph_patch:twin_fix_dag_4_dag_first_easy_4"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_easy_1",
+      "template": "linear",
+      "unique_graph_id": "linear_easy_1",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_easy_1",
+        "dag_first_easy_5"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:twin_fix_le_1_linear_easy_1"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_easy_5",
+      "template": "dag_first",
+      "unique_graph_id": "linear_easy_1",
+      "is_twin": true,
+      "twin_of": "linear_easy_1",
+      "twin_group": [
+        "linear_easy_1",
+        "dag_first_easy_5"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:twin_fix_le_1_dag_first_easy_5"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_easy_5",
+      "template": "dag",
+      "unique_graph_id": "dag_easy_5",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_easy_5",
+        "dag_first_easy_6"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:twin_fix_dag_5_dag_easy_5",
+        "graph_patch:twin_fix_dag_5_node13_14_pr8_dag_easy_5"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_easy_6",
+      "template": "dag_first",
+      "unique_graph_id": "dag_easy_5",
+      "is_twin": true,
+      "twin_of": "dag_easy_5",
+      "twin_group": [
+        "dag_easy_5",
+        "dag_first_easy_6"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:twin_fix_dag_5_dag_first_easy_6",
+        "graph_patch:twin_fix_dag_5_node13_14_pr8_dag_first_easy_6"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_easy_6",
+      "template": "dag",
+      "unique_graph_id": "dag_easy_6",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_easy_6",
+        "dag_first_easy_7"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:coeff_63_fact_repr_dag_easy_6_and_twin"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_easy_7",
+      "template": "dag_first",
+      "unique_graph_id": "dag_easy_6",
+      "is_twin": true,
+      "twin_of": "dag_easy_6",
+      "twin_group": [
+        "dag_easy_6",
+        "dag_first_easy_7"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:coeff_63_fact_repr_dag_first_easy_7"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_easy_7",
+      "template": "dag",
+      "unique_graph_id": "dag_easy_7",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_easy_7",
+        "dag_first_easy_8"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:twin_fix_dag_7_dag_easy_7"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_easy_8",
+      "template": "dag_first",
+      "unique_graph_id": "dag_easy_7",
+      "is_twin": true,
+      "twin_of": "dag_easy_7",
+      "twin_group": [
+        "dag_easy_7",
+        "dag_first_easy_8"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:twin_fix_dag_7_dag_first_easy_8"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_easy_8",
+      "template": "dag",
+      "unique_graph_id": "dag_easy_8",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_easy_8",
+        "dag_first_easy_9"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:twin_fix_dag_8_dag_easy_8"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_easy_9",
+      "template": "dag_first",
+      "unique_graph_id": "dag_easy_8",
+      "is_twin": true,
+      "twin_of": "dag_easy_8",
+      "twin_group": [
+        "dag_easy_8",
+        "dag_first_easy_9"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:twin_fix_dag_8_dag_first_easy_9"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_easy_2",
+      "template": "linear",
+      "unique_graph_id": "linear_easy_2",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_easy_2",
+        "dag_first_easy_10"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_easy_10",
+      "template": "dag_first",
+      "unique_graph_id": "linear_easy_2",
+      "is_twin": true,
+      "twin_of": "linear_easy_2",
+      "twin_group": [
+        "linear_easy_2",
+        "dag_first_easy_10"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_easy_9",
+      "template": "dag",
+      "unique_graph_id": "dag_easy_9",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_easy_9",
+        "dag_first_easy_11"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:twin_fix_dag_9_node10_dag_easy_9",
+        "graph_patch:twin_fix_dag_9_node9_pr8_dag_easy_9"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_easy_11",
+      "template": "dag_first",
+      "unique_graph_id": "dag_easy_9",
+      "is_twin": true,
+      "twin_of": "dag_easy_9",
+      "twin_group": [
+        "dag_easy_9",
+        "dag_first_easy_11"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:twin_fix_dag_9_node10_dag_first_easy_11",
+        "graph_patch:twin_fix_dag_9_node9_pr8_dag_first_easy_11"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_easy_3",
+      "template": "linear",
+      "unique_graph_id": "linear_easy_3",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_easy_3",
+        "dag_first_easy_12"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:twin_fix_le_3_linear_easy_3"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_easy_12",
+      "template": "dag_first",
+      "unique_graph_id": "linear_easy_3",
+      "is_twin": true,
+      "twin_of": "linear_easy_3",
+      "twin_group": [
+        "linear_easy_3",
+        "dag_first_easy_12"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:twin_fix_le_3_dag_first_easy_12"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_easy_10",
+      "template": "dag",
+      "unique_graph_id": "dag_easy_10",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_easy_10",
+        "dag_first_easy_13"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:coeff_63_fact_repr_dag_easy_10_and_twin"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_easy_13",
+      "template": "dag_first",
+      "unique_graph_id": "dag_easy_10",
+      "is_twin": true,
+      "twin_of": "dag_easy_10",
+      "twin_group": [
+        "dag_easy_10",
+        "dag_first_easy_13"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:coeff_63_fact_repr_dag_first_easy_13"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_easy_11",
+      "template": "dag",
+      "unique_graph_id": "dag_easy_11",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_easy_11",
+        "dag_first_easy_14"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:ideal_company_male_students@node_4",
+        "graph_patch:twin_fix_dag_11_dag_easy_11"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_easy_14",
+      "template": "dag_first",
+      "unique_graph_id": "dag_easy_11",
+      "is_twin": true,
+      "twin_of": "dag_easy_11",
+      "twin_group": [
+        "dag_easy_11",
+        "dag_first_easy_14"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:ideal_company_male_students@node_4",
+        "graph_patch:twin_fix_dag_11_dag_first_easy_14"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_easy_12",
+      "template": "dag",
+      "unique_graph_id": "dag_easy_12",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_easy_12",
+        "dag_first_easy_15"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0120@node_8",
+        "graph_patch:twin_fix_dag_12_dag_easy_12"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_easy_15",
+      "template": "dag_first",
+      "unique_graph_id": "dag_easy_12",
+      "is_twin": true,
+      "twin_of": "dag_easy_12",
+      "twin_group": [
+        "dag_easy_12",
+        "dag_first_easy_15"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0120@node_8",
+        "graph_patch:twin_fix_dag_12_dag_first_easy_15"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_easy_13",
+      "template": "dag",
+      "unique_graph_id": "dag_easy_13",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_easy_13",
+        "dag_first_easy_16"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_easy_16",
+      "template": "dag_first",
+      "unique_graph_id": "dag_easy_13",
+      "is_twin": true,
+      "twin_of": "dag_easy_13",
+      "twin_group": [
+        "dag_easy_13",
+        "dag_first_easy_16"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_easy_14",
+      "template": "dag",
+      "unique_graph_id": "dag_easy_14",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_easy_14",
+        "dag_first_easy_17"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:twin_fix_dag_14_dag_easy_14"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_easy_17",
+      "template": "dag_first",
+      "unique_graph_id": "dag_easy_14",
+      "is_twin": true,
+      "twin_of": "dag_easy_14",
+      "twin_group": [
+        "dag_easy_14",
+        "dag_first_easy_17"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:twin_fix_dag_14_dag_first_easy_17"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_easy_15",
+      "template": "dag",
+      "unique_graph_id": "dag_easy_15",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_easy_15",
+        "dag_first_easy_18"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:twin_fix_dag_15_dag_easy_15"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_easy_18",
+      "template": "dag_first",
+      "unique_graph_id": "dag_easy_15",
+      "is_twin": true,
+      "twin_of": "dag_easy_15",
+      "twin_group": [
+        "dag_easy_15",
+        "dag_first_easy_18"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:twin_fix_dag_15_dag_first_easy_18"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_easy_16",
+      "template": "dag",
+      "unique_graph_id": "dag_easy_16",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_easy_16",
+        "dag_first_easy_19"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:twin_fix_dag_16_dag_easy_16"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_easy_19",
+      "template": "dag_first",
+      "unique_graph_id": "dag_easy_16",
+      "is_twin": true,
+      "twin_of": "dag_easy_16",
+      "twin_group": [
+        "dag_easy_16",
+        "dag_first_easy_19"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:twin_fix_dag_16_dag_first_easy_19"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_easy_17",
+      "template": "dag",
+      "unique_graph_id": "dag_easy_17",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_easy_17",
+        "dag_first_easy_20"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0039@node_3",
+        "graph_patch:twin_fix_dag_17_dag_easy_17"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_easy_20",
+      "template": "dag_first",
+      "unique_graph_id": "dag_easy_17",
+      "is_twin": true,
+      "twin_of": "dag_easy_17",
+      "twin_group": [
+        "dag_easy_17",
+        "dag_first_easy_20"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0039@node_3",
+        "graph_patch:twin_fix_dag_17_dag_first_easy_20"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_easy_4",
+      "template": "linear",
+      "unique_graph_id": "linear_easy_4",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_easy_4"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:linear_easy_4_real_coeffs"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_easy_5",
+      "template": "linear",
+      "unique_graph_id": "linear_easy_5",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_easy_5"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_easy_6",
+      "template": "linear",
+      "unique_graph_id": "linear_easy_6",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_easy_6"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:linear_easy_6_node2_fix"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_easy_7",
+      "template": "linear",
+      "unique_graph_id": "linear_easy_7",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_easy_7"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0353@node_3",
+        "graph_patch:linear_easy_7_fixes"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_easy_8",
+      "template": "linear",
+      "unique_graph_id": "linear_easy_8",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_easy_8"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_ORD_QUAD_DIV_SQUARE@node_7",
+        "graph_patch:linear_easy_8_fixes"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_easy_9",
+      "template": "linear",
+      "unique_graph_id": "linear_easy_9",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_easy_9"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:linear_easy_9_positive_faces"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_easy_10",
+      "template": "linear",
+      "unique_graph_id": "linear_easy_10",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_easy_10"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:linear_easy_10_fixes"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_easy_11",
+      "template": "linear",
+      "unique_graph_id": "linear_easy_11",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_easy_11"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_ORD_UNIQUE_SUM_SET@node_8",
+        "graph_patch:linear_easy_11_fixes"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_easy_12",
+      "template": "linear",
+      "unique_graph_id": "linear_easy_12",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_easy_12"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_easy_13",
+      "template": "linear",
+      "unique_graph_id": "linear_easy_13",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_easy_13"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0249@node_13",
+        "graph_patch:linear_easy_13_node3_log2"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_easy_14",
+      "template": "linear",
+      "unique_graph_id": "linear_easy_14",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_easy_14"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_easy_15",
+      "template": "linear",
+      "unique_graph_id": "linear_easy_15",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_easy_15"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_easy_16",
+      "template": "linear",
+      "unique_graph_id": "linear_easy_16",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_easy_16"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0395@node_4",
+        "source_patch:S0254@node_14",
+        "graph_patch:linear_easy_16_fixes"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_easy_17",
+      "template": "linear",
+      "unique_graph_id": "linear_easy_17",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_easy_17"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_easy_18",
+      "template": "linear",
+      "unique_graph_id": "linear_easy_18",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_easy_18"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": false,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_easy_19",
+      "template": "linear",
+      "unique_graph_id": "linear_easy_19",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_easy_19"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_easy_20",
+      "template": "linear",
+      "unique_graph_id": "linear_easy_20",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_easy_20"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0956@node_4",
+        "source_patch:S0395@node_8"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_easy_21",
+      "template": "linear",
+      "unique_graph_id": "linear_easy_21",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_easy_21"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:linear_easy_21_gumballs_inventory"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_easy_22",
+      "template": "linear",
+      "unique_graph_id": "linear_easy_22",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_easy_22"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0120@node_4",
+        "graph_patch:linear_easy_22_node3_factorial"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_easy_23",
+      "template": "linear",
+      "unique_graph_id": "linear_easy_23",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_easy_23"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:f_x_0_gt_zero@node_5",
+        "graph_patch:linear_easy_23_node14_exp"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_easy_21",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_easy_21",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_easy_21"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:bt_easy_21_pr8"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_easy_22",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_easy_22",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_easy_22"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_ORD_DIFF_SQUARES@node_10"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    }
+  ]
+}

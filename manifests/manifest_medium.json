@@ -1,0 +1,3159 @@
+{
+  "split": "medium",
+  "total_graphs": 150,
+  "unique_graphs": 122,
+  "twin_groups": 28,
+  "entries": [
+    {
+      "question_id": "backtracking_medium_1",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_1",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_1"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0039@node_4"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_2",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_2",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_2"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0016@node_15",
+        "source_patch:S0120@node_17",
+        "source_patch:MH_0161@node_18",
+        "graph_patch:bt_med_pf_restore_backtracking_medium_2"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_3",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_3",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_3"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0194_483@node_6",
+        "source_patch:S0656@node_24",
+        "graph_patch:bt_med_pf_restore_backtracking_medium_3"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_4",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_4",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_4"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:f_x_0_gt_zero@node_0",
+        "source_patch:MH_0006@node_9",
+        "graph_patch:bt_med_pf_restore_backtracking_medium_4"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_5",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_5",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_5"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "graph_patch:bt_med_pf_restore_backtracking_medium_5"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_6",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_6",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_6"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0016@node_1",
+        "source_patch:MH_0013@node_18",
+        "source_patch:MH_0001@node_19",
+        "graph_patch:bt_med_pf_restore_backtracking_medium_6"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_7",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_7",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_7"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0001@node_1",
+        "source_patch:S0254@node_16",
+        "graph_patch:bt_med_pf_restore_backtracking_medium_7"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_8",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_8",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_8"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0350@node_7",
+        "source_patch:MH_0006@node_9"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_9",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_9",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_9"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0016@node_0",
+        "source_patch:MH_0306@node_1"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_10",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_10",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_10"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_ORD_SQRT_ABC@node_3",
+        "source_patch:MH_0084@node_13"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_11",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_11",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_11"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_12",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_12",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_12"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0167@node_1"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_13",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_13",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_13"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0001@node_1",
+        "source_patch:MH_0021@node_18"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_14",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_14",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_14"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_ORD_UNIQUE_SUM_SET@node_1",
+        "source_patch:MH_0244@node_10",
+        "source_patch:MH_0022@node_19"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_15",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_15",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_15"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_16",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_16",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_16"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0001@node_12"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_17",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_17",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_17"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0111@node_10",
+        "source_patch:S0039@node_13"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_18",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_18",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_18"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0194_483@node_1"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_19",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_19",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_19"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0403@node_16"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_20",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_20",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_20"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0001@node_9",
+        "source_patch:MH_0476@node_20",
+        "source_patch:MH_0274@node_15",
+        "source_patch:MH_0022@node_16"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_21",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_21",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_21"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_1",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_1",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_1"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0001@node_7",
+        "source_patch:S0039@node_8",
+        "source_patch:MH_0244@node_27"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_2",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_2",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_2"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0006@node_11",
+        "source_patch:MH_0001@node_19",
+        "source_patch:MH_ORD_TWO_MOD_DIV@node_26"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_3",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_3",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_3"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:f_x_0_gt_zero@node_24",
+        "source_patch:MH_0410@node_29",
+        "source_patch:MH_ORD_M2_2PN@node_30",
+        "graph_patch:m2n2_scalar_dag_medium_3_node_24"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_4",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_4",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_4"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0102@node_5",
+        "source_patch:S0656@node_10",
+        "source_patch:MH_0304@node_22",
+        "source_patch:S0254@node_28"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_5",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_5",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_5"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0022@node_3",
+        "source_patch:MH_0136@node_9"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_6",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_6",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_6"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_7",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_7",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_7"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0069@node_0",
+        "source_patch:MH_0084@node_5",
+        "source_patch:MH_0245@node_23"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_8",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_8",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_8"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:ideal_company_male_students@node_3",
+        "source_patch:MH_0021@node_6",
+        "source_patch:MH_0426@node_19",
+        "graph_patch:dag_medium_8_order_fk_fl_pairs"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": true,
+      "unrecoverable_reasons": [
+        "MH_0392@node_21: begins with the largest possible number of primes"
+      ]
+    },
+    {
+      "question_id": "dag_medium_9",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_9",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_9"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0244@node_2"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_10",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_10",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_10"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0016@node_14",
+        "source_patch:MH_0001@node_20",
+        "source_patch:MH_0111@node_27",
+        "source_patch:MH_0069@node_30"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_11",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_11",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_11"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0410@node_15"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_12",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_12",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_12"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0353@node_2",
+        "source_patch:MH_0006@node_4",
+        "source_patch:MH_0006@node_10"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_13",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_13",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_13"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:magnetic_cars@node_5",
+        "source_patch:MH_0274@node_6",
+        "source_patch:MH_0021@node_18"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_14",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_14",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_14"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0006@node_2"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_15",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_15",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_15"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0249@node_13",
+        "source_patch:MH_0006@node_18",
+        "source_patch:MH_ORD_UNIQUE_SUM_SET@node_23"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_16",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_16",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_16"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0006@node_13",
+        "source_patch:MH_0006@node_18",
+        "source_patch:MH_0136@node_33"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_17",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_17",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_17"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0022@node_2",
+        "source_patch:MH_ORD_REAL_TRIPLES_2ABC@node_9",
+        "source_patch:MH_0013@node_11",
+        "source_patch:S0249@node_18"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_18",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_18",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_18"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0274@node_17"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_19",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_19",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_19"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0254@node_15",
+        "source_patch:S0618@node_19",
+        "source_patch:MH_0006@node_29"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_20",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_20",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_20",
+        "dag_first_medium_1"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0001@node_11"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_1",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_20",
+      "is_twin": true,
+      "twin_of": "dag_medium_20",
+      "twin_group": [
+        "dag_medium_20",
+        "dag_first_medium_1"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0001@node_11"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_21",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_21",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_21",
+        "dag_first_medium_2"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_ORD_UNIQUE_SUM_SET@node_29",
+        "source_patch:ideal_company_male_students@node_33"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_2",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_21",
+      "is_twin": true,
+      "twin_of": "dag_medium_21",
+      "twin_group": [
+        "dag_medium_21",
+        "dag_first_medium_2"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_ORD_UNIQUE_SUM_SET@node_29",
+        "source_patch:ideal_company_male_students@node_33"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_22",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_22",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_22",
+        "dag_first_medium_3"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0426@node_24"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_3",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_22",
+      "is_twin": true,
+      "twin_of": "dag_medium_22",
+      "twin_group": [
+        "dag_medium_22",
+        "dag_first_medium_3"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0426@node_24"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_23",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_23",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_23",
+        "dag_first_medium_4"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0120@node_0",
+        "source_patch:MH_0254@node_17"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_4",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_23",
+      "is_twin": true,
+      "twin_of": "dag_medium_23",
+      "twin_group": [
+        "dag_medium_23",
+        "dag_first_medium_4"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0120@node_0",
+        "source_patch:MH_0254@node_17"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_24",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_24",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_24",
+        "dag_first_medium_5"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_5",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_24",
+      "is_twin": true,
+      "twin_of": "dag_medium_24",
+      "twin_group": [
+        "dag_medium_24",
+        "dag_first_medium_5"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_25",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_25",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_25",
+        "dag_first_medium_6"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0001@node_27"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_6",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_25",
+      "is_twin": true,
+      "twin_of": "dag_medium_25",
+      "twin_group": [
+        "dag_medium_25",
+        "dag_first_medium_6"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0001@node_27"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_26",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_26",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_26",
+        "dag_first_medium_7"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0001@node_3",
+        "source_patch:MH_ORD_S3_COLORING@node_15",
+        "source_patch:MH_ORD_SQRT_ABC@node_28"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_7",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_26",
+      "is_twin": true,
+      "twin_of": "dag_medium_26",
+      "twin_group": [
+        "dag_medium_26",
+        "dag_first_medium_7"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0001@node_3",
+        "source_patch:MH_ORD_S3_COLORING@node_15",
+        "source_patch:MH_ORD_SQRT_ABC@node_28"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_27",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_27",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_27",
+        "dag_first_medium_8"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_8",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_27",
+      "is_twin": true,
+      "twin_of": "dag_medium_27",
+      "twin_group": [
+        "dag_medium_27",
+        "dag_first_medium_8"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_28",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_28",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_28",
+        "dag_first_medium_9"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0013@node_0",
+        "source_patch:MH_ORD_QUAD_DIV_SQUARE@node_5",
+        "source_patch:ideal_company_male_students@node_13"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_9",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_28",
+      "is_twin": true,
+      "twin_of": "dag_medium_28",
+      "twin_group": [
+        "dag_medium_28",
+        "dag_first_medium_9"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0013@node_0",
+        "source_patch:MH_ORD_QUAD_DIV_SQUARE@node_5",
+        "source_patch:ideal_company_male_students@node_13",
+        "graph_patch:mh_twin_sync_dag_first_medium_9"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_29",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_29",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_29",
+        "dag_first_medium_10"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0084@node_12"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_10",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_29",
+      "is_twin": true,
+      "twin_of": "dag_medium_29",
+      "twin_group": [
+        "dag_medium_29",
+        "dag_first_medium_10"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0084@node_12"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_30",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_30",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_30",
+        "dag_first_medium_11"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": false,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_11",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_30",
+      "is_twin": true,
+      "twin_of": "dag_medium_30",
+      "twin_group": [
+        "dag_medium_30",
+        "dag_first_medium_11"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": false,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_31",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_31",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_31",
+        "dag_first_medium_12"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0013@node_10"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": true,
+      "unrecoverable_reasons": [
+        "MH_0392@node_20: begins with the largest possible number of primes"
+      ]
+    },
+    {
+      "question_id": "dag_first_medium_12",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_31",
+      "is_twin": true,
+      "twin_of": "dag_medium_31",
+      "twin_group": [
+        "dag_medium_31",
+        "dag_first_medium_12"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0013@node_10"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": true,
+      "unrecoverable_reasons": [
+        "MH_0392@node_20: begins with the largest possible number of primes"
+      ]
+    },
+    {
+      "question_id": "dag_medium_32",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_32",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_32",
+        "dag_first_medium_13"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_13",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_32",
+      "is_twin": true,
+      "twin_of": "dag_medium_32",
+      "twin_group": [
+        "dag_medium_32",
+        "dag_first_medium_13"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_33",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_33",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_33",
+        "dag_first_medium_14"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_14",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_33",
+      "is_twin": true,
+      "twin_of": "dag_medium_33",
+      "twin_group": [
+        "dag_medium_33",
+        "dag_first_medium_14"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_34",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_34",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_34",
+        "dag_first_medium_15"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0115@node_17",
+        "source_patch:MH_0123@node_25"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_15",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_34",
+      "is_twin": true,
+      "twin_of": "dag_medium_34",
+      "twin_group": [
+        "dag_medium_34",
+        "dag_first_medium_15"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0115@node_17",
+        "source_patch:MH_0123@node_25"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_1",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_1",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_1"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0254@node_2",
+        "source_patch:MH_0161@node_29",
+        "source_patch:MH_ORD_UNIQUE_SUM_SET@node_31"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_2",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_2",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_2"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_3",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_3",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_3"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0956@node_32",
+        "source_patch:MH_0016@node_34",
+        "graph_patch:m2n2_scalar_linear_medium_3_node_15"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_4",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_4",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_4"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0006@node_27",
+        "source_patch:MH_0001@node_33"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_5",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_5",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_5"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0167@node_0",
+        "source_patch:MH_0224@node_25",
+        "source_patch:MH_0194_483@node_31"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_6",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_6",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_6"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0001@node_5",
+        "graph_patch:m2n2_scalar_linear_medium_6_node_26"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_7",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_7",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_7"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0194_483@node_29"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_8",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_8",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_8"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0410@node_12",
+        "source_patch:S0395@node_14",
+        "source_patch:MH_0022@node_19"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_9",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_9",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_9"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0006@node_7",
+        "source_patch:MH_0115@node_8"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_10",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_10",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_10"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0350@node_7",
+        "source_patch:S0353@node_21",
+        "source_patch:MH_0111@node_30"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_11",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_11",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_11"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0120@node_0",
+        "source_patch:S0039@node_12"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_12",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_12",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_12"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_13",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_13",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_13"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0016@node_5"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_14",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_14",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_14"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0006@node_2",
+        "source_patch:MH_ORD_REAL_TRIPLES_2ABC@node_12",
+        "source_patch:MH_0254@node_20"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_15",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_15",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_15"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0111@node_11",
+        "source_patch:magnetic_cars@node_17",
+        "source_patch:MH_0013@node_19",
+        "source_patch:S0618@node_23"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_16",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_16",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_16"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0102@node_9",
+        "source_patch:magnetic_cars@node_19"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_17",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_17",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_17"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0016@node_14",
+        "source_patch:MH_0111@node_31"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_18",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_18",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_18"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_ORD_DIFF_SQUARES@node_22"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_19",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_19",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_19"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0956@node_13",
+        "source_patch:MH_0167@node_27",
+        "source_patch:MH_ORD_QUAD_DIV_SQUARE@node_31",
+        "graph_patch:m2n2_scalar_linear_medium_19_node_2"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_22",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_22",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_22"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0001@node_1",
+        "source_patch:MH_0111@node_12"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_23",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_23",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_23"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0022@node_2",
+        "source_patch:MH_0153@node_4"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_24",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_24",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_24"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_ORD_POLY_K_EXP@node_2",
+        "source_patch:MH_0069@node_25"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_25",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_25",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_25"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0254@node_2"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_26",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_26",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_26"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0270@node_9"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_27",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_27",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_27"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0254@node_8",
+        "source_patch:MH_0022@node_9",
+        "source_patch:MH_0016@node_17"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_28",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_28",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_28"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_29",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_29",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_29"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0115@node_11",
+        "source_patch:S0249@node_12"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_35",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_35",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_35"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0270@node_4"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_36",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_36",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_36"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0021@node_11",
+        "source_patch:MH_0084@node_17",
+        "source_patch:MH_ORD_REAL_TRIPLES_2ABC@node_28"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_37",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_37",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_37"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_38",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_38",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_38"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0249@node_6",
+        "source_patch:MH_0016@node_9",
+        "source_patch:S0353@node_13",
+        "source_patch:S0120@node_26",
+        "source_patch:MH_ORD_REAL_TRIPLES_2ABC@node_31"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_39",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_39",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_39"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:magnetic_cars@node_27"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_40",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_40",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_40"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0353@node_1",
+        "source_patch:MH_0001@node_17"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": true,
+      "unrecoverable_reasons": [
+        "MH_0392@node_19: begins with the largest possible number of primes"
+      ]
+    },
+    {
+      "question_id": "dag_medium_41",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_41",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_41"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0956@node_30"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_42",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_42",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_42"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0136@node_8",
+        "source_patch:MH_ORD_S3_COLORING@node_21"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_43",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_43",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_43"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_ORD_QUAD_DIV_SQUARE@node_21"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_44",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_44",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_44"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0120@node_33"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_45",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_45",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_45",
+        "dag_first_medium_16"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0001@node_21"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_16",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_45",
+      "is_twin": true,
+      "twin_of": "dag_medium_45",
+      "twin_group": [
+        "dag_medium_45",
+        "dag_first_medium_16"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0001@node_21"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_46",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_46",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_46",
+        "dag_first_medium_17"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0006@node_11",
+        "source_patch:S0120@node_8"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_17",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_46",
+      "is_twin": true,
+      "twin_of": "dag_medium_46",
+      "twin_group": [
+        "dag_medium_46",
+        "dag_first_medium_17"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0006@node_11",
+        "source_patch:S0120@node_8"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_47",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_47",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_47",
+        "dag_first_medium_18"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0353@node_3",
+        "source_patch:MH_0136@node_14",
+        "source_patch:S0039@node_26"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_18",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_47",
+      "is_twin": true,
+      "twin_of": "dag_medium_47",
+      "twin_group": [
+        "dag_medium_47",
+        "dag_first_medium_18"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0353@node_3",
+        "source_patch:MH_0136@node_14",
+        "source_patch:S0039@node_26"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_48",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_48",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_48",
+        "dag_first_medium_19"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_19",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_48",
+      "is_twin": true,
+      "twin_of": "dag_medium_48",
+      "twin_group": [
+        "dag_medium_48",
+        "dag_first_medium_19"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_49",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_49",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_49",
+        "dag_first_medium_20"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0084@node_8"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_20",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_49",
+      "is_twin": true,
+      "twin_of": "dag_medium_49",
+      "twin_group": [
+        "dag_medium_49",
+        "dag_first_medium_20"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0084@node_8",
+        "graph_patch:mh_twin_sync_dag_first_medium_20"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_50",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_50",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_50",
+        "dag_first_medium_21"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0001@node_17",
+        "source_patch:MH_0016@node_33"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_21",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_50",
+      "is_twin": true,
+      "twin_of": "dag_medium_50",
+      "twin_group": [
+        "dag_medium_50",
+        "dag_first_medium_21"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0001@node_17",
+        "source_patch:MH_0016@node_33"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_51",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_51",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_51",
+        "dag_first_medium_22"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0618@node_2",
+        "source_patch:MH_0115@node_4"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_22",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_51",
+      "is_twin": true,
+      "twin_of": "dag_medium_51",
+      "twin_group": [
+        "dag_medium_51",
+        "dag_first_medium_22"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0618@node_2",
+        "source_patch:MH_0115@node_4"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_52",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_52",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_52",
+        "dag_first_medium_23"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0069@node_32"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_23",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_52",
+      "is_twin": true,
+      "twin_of": "dag_medium_52",
+      "twin_group": [
+        "dag_medium_52",
+        "dag_first_medium_23"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0069@node_32"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_53",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_53",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_53",
+        "dag_first_medium_24"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": false,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_24",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_53",
+      "is_twin": true,
+      "twin_of": "dag_medium_53",
+      "twin_group": [
+        "dag_medium_53",
+        "dag_first_medium_24"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": false,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_54",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_54",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_54",
+        "dag_first_medium_25"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0167@node_0",
+        "source_patch:MH_0161@node_8",
+        "source_patch:MH_0022@node_10",
+        "source_patch:MH_0245@node_15"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_25",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_54",
+      "is_twin": true,
+      "twin_of": "dag_medium_54",
+      "twin_group": [
+        "dag_medium_54",
+        "dag_first_medium_25"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0167@node_0",
+        "source_patch:MH_0161@node_8",
+        "source_patch:MH_0022@node_10",
+        "source_patch:MH_0245@node_15",
+        "graph_patch:mh_twin_sync_dag_first_medium_25"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_20",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_20",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_20"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_ORD_REAL_TRIPLES_2ABC@node_17",
+        "source_patch:MH_0022@node_29"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": true,
+      "unrecoverable_reasons": [
+        "MH_0345@node_3: Jim wrote a sequence of symbols a total of"
+      ]
+    },
+    {
+      "question_id": "linear_medium_21",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_21",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_21"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0306@node_3",
+        "source_patch:f_x_0_gt_zero@node_29"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_22",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_22",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_22"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0115@node_6",
+        "source_patch:MH_0022@node_11"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_23",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_23",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_23"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_24",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_24",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_24"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0013@node_16",
+        "source_patch:MH_ORD_M2_2PN@node_28"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_25",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_25",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_25"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_ORD_M2_2PN@node_9",
+        "source_patch:MH_ORD_AK_PLUS_B_DIV_AB@node_18"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_26",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_26",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_26"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_ORD_M2_2PN@node_22"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_27",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_27",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_27"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0039@node_10"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_28",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_28",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_28"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_30",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_30",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_30"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0069@node_11",
+        "source_patch:MH_0001@node_13"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_31",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_31",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_31"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "backtracking_medium_32",
+      "template": "backtracking",
+      "unique_graph_id": "backtracking_medium_32",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "backtracking_medium_32"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [],
+      "modified_vs_pr8": false,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_55",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_55",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_55"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0021@node_20"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_56",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_56",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_56"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0006@node_7"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_57",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_57",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_57"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_ORD_MN_SUM_SQUARES@node_12"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_58",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_58",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_58",
+        "dag_first_medium_26"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0244@node_33"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_26",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_58",
+      "is_twin": true,
+      "twin_of": "dag_medium_58",
+      "twin_group": [
+        "dag_medium_58",
+        "dag_first_medium_26"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0244@node_33"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_59",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_59",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_59",
+        "dag_first_medium_27"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0395@node_5",
+        "source_patch:MH_0245@node_30"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_27",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_59",
+      "is_twin": true,
+      "twin_of": "dag_medium_59",
+      "twin_group": [
+        "dag_medium_59",
+        "dag_first_medium_27"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:S0395@node_5",
+        "source_patch:MH_0245@node_30"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_medium_60",
+      "template": "dag",
+      "unique_graph_id": "dag_medium_60",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "dag_medium_60",
+        "dag_first_medium_28"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0001@node_20"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "dag_first_medium_28",
+      "template": "dag_first",
+      "unique_graph_id": "dag_medium_60",
+      "is_twin": true,
+      "twin_of": "dag_medium_60",
+      "twin_group": [
+        "dag_medium_60",
+        "dag_first_medium_28"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_0001@node_20"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_29",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_29",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_29"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:magnetic_cars@node_4",
+        "source_patch:MH_0153@node_10",
+        "source_patch:MH_0013@node_29",
+        "source_patch:MH_0001@node_30"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    },
+    {
+      "question_id": "linear_medium_30",
+      "template": "linear",
+      "unique_graph_id": "linear_medium_30",
+      "is_twin": false,
+      "twin_of": null,
+      "twin_group": [
+        "linear_medium_30"
+      ],
+      "tier1_passed": true,
+      "tier1_errors": 0,
+      "tier1_warnings": 0,
+      "patches_applied": [
+        "source_patch:MH_ORD_REAL_TRIPLES_2ABC@node_4",
+        "source_patch:S0249@node_30"
+      ],
+      "modified_vs_pr8": true,
+      "modified_vs_main": true,
+      "unrecoverable_flag": false,
+      "unrecoverable_reasons": []
+    }
+  ]
+}
