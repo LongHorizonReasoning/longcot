@@ -823,7 +823,8 @@
       "tier1_errors": 0,
       "tier1_warnings": 0,
       "patches_applied": [
-        "source_patch:MH_0274@node_17"
+        "source_patch:MH_0274@node_17",
+        "graph_patch:grid_tri_83_dag_medium_18"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -1496,7 +1497,8 @@
       "patches_applied": [
         "source_patch:MH_0254@node_2",
         "source_patch:MH_0161@node_29",
-        "source_patch:MH_ORD_UNIQUE_SUM_SET@node_31"
+        "source_patch:MH_ORD_UNIQUE_SUM_SET@node_31",
+        "graph_patch:grid_tri_83_linear_medium_1"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -1957,7 +1959,8 @@
       "tier1_errors": 0,
       "tier1_warnings": 0,
       "patches_applied": [
-        "source_patch:MH_0254@node_2"
+        "source_patch:MH_0254@node_2",
+        "graph_patch:grid_tri_83_backtracking_medium_25"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -2267,7 +2270,8 @@
       "tier1_errors": 0,
       "tier1_warnings": 0,
       "patches_applied": [
-        "source_patch:MH_0001@node_21"
+        "source_patch:MH_0001@node_21",
+        "graph_patch:grid_tri_83_dag_medium_45"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -2288,7 +2292,8 @@
       "tier1_errors": 0,
       "tier1_warnings": 0,
       "patches_applied": [
-        "source_patch:MH_0001@node_21"
+        "source_patch:MH_0001@node_21",
+        "graph_patch:grid_tri_83_dag_first_medium_16"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,

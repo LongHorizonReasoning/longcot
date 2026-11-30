@@ -19,7 +19,8 @@
       "patches_applied": [
         "source_patch:magnetic_cars@node_3",
         "source_patch:MH_ORD_S3_COLORING@node_9",
-        "source_patch:MH_0021@node_12"
+        "source_patch:MH_0021@node_12",
+        "graph_patch:grid_tri_83_backtracking_hard_1"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -224,7 +225,8 @@
       "tier1_errors": 0,
       "tier1_warnings": 0,
       "patches_applied": [
-        "source_patch:MH_0021@node_12"
+        "source_patch:MH_0021@node_12",
+        "graph_patch:grid_tri_83_backtracking_hard_11"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -268,7 +270,8 @@
       "patches_applied": [
         "source_patch:MH_0006@node_8",
         "source_patch:MH_0224@node_16",
-        "source_patch:S0039@node_23"
+        "source_patch:S0039@node_23",
+        "graph_patch:grid_tri_83_backtracking_hard_13"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -436,7 +439,8 @@
       "tier1_warnings": 0,
       "patches_applied": [
         "source_patch:MH_0001@node_5",
-        "graph_patch:m2n2_scalar_backtracking_hard_21_node_4"
+        "graph_patch:m2n2_scalar_backtracking_hard_21_node_4",
+        "graph_patch:grid_tri_83_backtracking_hard_21"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -621,7 +625,8 @@
       "tier1_errors": 0,
       "tier1_warnings": 0,
       "patches_applied": [
-        "source_patch:MH_0123@node_16"
+        "source_patch:MH_0123@node_16",
+        "graph_patch:grid_tri_83_backtracking_hard_30"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -722,7 +727,8 @@
       "patches_applied": [
         "source_patch:f_x_0_gt_zero@node_0",
         "source_patch:MH_0022@node_16",
-        "source_patch:MH_0001@node_19"
+        "source_patch:MH_0001@node_19",
+        "graph_patch:grid_tri_83_backtracking_hard_35"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -1289,7 +1295,8 @@
       "tier1_warnings": 0,
       "patches_applied": [
         "source_patch:MH_0084@node_21",
-        "source_patch:S0395@node_37"
+        "source_patch:S0395@node_37",
+        "graph_patch:grid_tri_83_dag_hard_23"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -1402,7 +1409,8 @@
       "tier1_warnings": 0,
       "patches_applied": [
         "source_patch:MH_0001@node_18",
-        "source_patch:S0618@node_29"
+        "source_patch:S0618@node_29",
+        "graph_patch:grid_tri_83_dag_hard_28"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -1551,7 +1559,8 @@
       "tier1_warnings": 0,
       "patches_applied": [
         "source_patch:MH_0161@node_24",
-        "source_patch:S0249@node_37"
+        "source_patch:S0249@node_37",
+        "graph_patch:grid_tri_83_dag_hard_35"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -1687,7 +1696,8 @@
       "patches_applied": [
         "source_patch:MH_0022@node_6",
         "source_patch:MH_0161@node_7",
-        "source_patch:MH_0224@node_12"
+        "source_patch:MH_0224@node_12",
+        "graph_patch:grid_tri_83_dag_first_hard_4"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -1758,6 +1768,7 @@
         "source_patch:MH_ORD_UNIQUE_SUM_SET@node_39",
         "source_patch:S0395@node_47",
         "graph_patch:m2n2_scalar_dag_first_hard_6_node_36",
+        "graph_patch:grid_tri_83_dag_first_hard_6",
         "graph_patch:dag_first_hard_6_pqr_keyed_third_2"
       ],
       "modified_vs_pr8": true,
@@ -1881,7 +1892,8 @@
         "source_patch:MH_0001@node_6",
         "source_patch:MH_0016@node_15",
         "source_patch:MH_0123@node_37",
-        "source_patch:MH_ORD_POLY_K_EXP@node_46"
+        "source_patch:MH_ORD_POLY_K_EXP@node_46",
+        "graph_patch:grid_tri_83_dag_hard_41"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -1908,7 +1920,8 @@
         "source_patch:MH_0016@node_15",
         "source_patch:MH_0123@node_37",
         "source_patch:MH_ORD_POLY_K_EXP@node_46",
-        "graph_patch:mh_twin_sync_dag_first_hard_9"
+        "graph_patch:mh_twin_sync_dag_first_hard_9",
+        "graph_patch:grid_tri_83_dag_first_hard_9"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -2618,7 +2631,8 @@
       "tier1_warnings": 0,
       "patches_applied": [
         "source_patch:S0249@node_14",
-        "source_patch:S0039@node_27"
+        "source_patch:S0039@node_27",
+        "graph_patch:grid_tri_83_dag_hard_54"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -2640,7 +2654,8 @@
       "tier1_warnings": 0,
       "patches_applied": [
         "source_patch:S0249@node_14",
-        "source_patch:S0039@node_27"
+        "source_patch:S0039@node_27",
+        "graph_patch:grid_tri_83_dag_first_hard_28"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -2818,7 +2833,8 @@
       "patches_applied": [
         "source_patch:S0656@node_1",
         "source_patch:MH_0021@node_26",
-        "source_patch:MH_0016@node_27"
+        "source_patch:MH_0016@node_27",
+        "graph_patch:grid_tri_83_dag_hard_57"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -2841,7 +2857,8 @@
       "patches_applied": [
         "source_patch:S0656@node_1",
         "source_patch:MH_0021@node_26",
-        "source_patch:MH_0016@node_27"
+        "source_patch:MH_0016@node_27",
+        "graph_patch:grid_tri_83_dag_first_hard_34"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -3086,7 +3103,8 @@
         "source_patch:MH_0403@node_1",
         "source_patch:MH_0153@node_13",
         "source_patch:S0254@node_26",
-        "source_patch:magnetic_cars@node_44"
+        "source_patch:magnetic_cars@node_44",
+        "graph_patch:grid_tri_83_dag_hard_61"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -3110,7 +3128,8 @@
         "source_patch:MH_0403@node_1",
         "source_patch:MH_0153@node_13",
         "source_patch:S0254@node_26",
-        "source_patch:magnetic_cars@node_44"
+        "source_patch:magnetic_cars@node_44",
+        "graph_patch:grid_tri_83_dag_first_hard_42"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -3229,7 +3248,8 @@
         "source_patch:magnetic_cars@node_8",
         "source_patch:MH_0224@node_24",
         "source_patch:MH_0102@node_31",
-        "source_patch:MH_ORD_NOT_DIVISIBLE_BY@node_41"
+        "source_patch:MH_ORD_NOT_DIVISIBLE_BY@node_41",
+        "graph_patch:grid_tri_83_dag_hard_64"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -3254,7 +3274,8 @@
         "source_patch:magnetic_cars@node_8",
         "source_patch:MH_0224@node_24",
         "source_patch:MH_0102@node_31",
-        "graph_patch:mh_standalone_var_sync_dag_first_hard_45"
+        "graph_patch:mh_standalone_var_sync_dag_first_hard_45",
+        "graph_patch:grid_tri_83_dag_first_hard_45"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -3506,7 +3527,8 @@
       "patches_applied": [
         "source_patch:MH_0161@node_13",
         "source_patch:MH_0115@node_19",
-        "source_patch:MH_0111@node_36"
+        "source_patch:MH_0111@node_36",
+        "graph_patch:grid_tri_83_linear_hard_5"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -3551,7 +3573,8 @@
         "source_patch:MH_ORD_DIFF_SQUARES@node_5",
         "source_patch:MH_0167@node_7",
         "source_patch:MH_0013@node_28",
-        "graph_patch:m2n2_scalar_linear_hard_7_node_17"
+        "graph_patch:m2n2_scalar_linear_hard_7_node_17",
+        "graph_patch:grid_tri_83_linear_hard_7"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -3657,7 +3680,8 @@
       "tier1_warnings": 0,
       "patches_applied": [
         "source_patch:MH_0006@node_22",
-        "source_patch:MH_0274@node_34"
+        "source_patch:MH_0274@node_34",
+        "graph_patch:grid_tri_83_linear_hard_12"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -3679,7 +3703,8 @@
       "patches_applied": [
         "source_patch:MH_0306@node_31",
         "source_patch:S0618@node_40",
-        "graph_patch:m2n2_scalar_linear_hard_13_node_24"
+        "graph_patch:m2n2_scalar_linear_hard_13_node_24",
+        "graph_patch:grid_tri_83_linear_hard_13"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -4449,7 +4474,8 @@
       "tier1_warnings": 0,
       "patches_applied": [
         "source_patch:MH_0111@node_24",
-        "source_patch:MH_0123@node_33"
+        "source_patch:MH_0123@node_33",
+        "graph_patch:grid_tri_83_dag_hard_72"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -4517,7 +4543,8 @@
         "source_patch:MH_0013@node_15",
         "source_patch:MH_ORD_REAL_TRIPLES_2ABC@node_36",
         "source_patch:S0039@node_37",
-        "source_patch:MH_ORD_UNIQUE_SUM_SET@node_39"
+        "source_patch:MH_ORD_UNIQUE_SUM_SET@node_39",
+        "graph_patch:grid_tri_83_dag_hard_75"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -4540,7 +4567,8 @@
         "source_patch:MH_0224@node_7",
         "source_patch:S0395@node_15",
         "source_patch:MH_ORD_DIFF_SQUARES@node_34",
-        "source_patch:MH_0006@node_41"
+        "source_patch:MH_0006@node_41",
+        "graph_patch:grid_tri_83_dag_hard_76"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -4600,7 +4628,8 @@
       "tier1_errors": 0,
       "tier1_warnings": 0,
       "patches_applied": [
-        "source_patch:S0395@node_31"
+        "source_patch:S0395@node_31",
+        "graph_patch:grid_tri_83_dag_hard_79"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -4952,7 +4981,8 @@
       "tier1_warnings": 0,
       "patches_applied": [
         "source_patch:MH_0001@node_2",
-        "source_patch:MH_0013@node_11"
+        "source_patch:MH_0013@node_11",
+        "graph_patch:grid_tri_83_dag_hard_92"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -4974,7 +5004,8 @@
       "tier1_warnings": 0,
       "patches_applied": [
         "source_patch:MH_0001@node_2",
-        "source_patch:MH_0013@node_11"
+        "source_patch:MH_0013@node_11",
+        "graph_patch:grid_tri_83_dag_first_hard_53"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -5409,7 +5440,8 @@
         "source_patch:MH_0013@node_5",
         "source_patch:MH_0102@node_21",
         "source_patch:MH_0123@node_26",
-        "source_patch:MH_0244@node_42"
+        "source_patch:MH_0244@node_42",
+        "graph_patch:grid_tri_83_dag_hard_102"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -5433,7 +5465,8 @@
         "source_patch:MH_0013@node_5",
         "source_patch:MH_0102@node_21",
         "source_patch:MH_0123@node_26",
-        "source_patch:MH_0244@node_42"
+        "source_patch:MH_0244@node_42",
+        "graph_patch:grid_tri_83_dag_first_hard_63"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -5457,7 +5490,8 @@
         "source_patch:S0395@node_0",
         "source_patch:MH_0136@node_3",
         "source_patch:MH_0001@node_36",
-        "source_patch:MH_ORD_QUAD_DIV_SQUARE@node_38"
+        "source_patch:MH_ORD_QUAD_DIV_SQUARE@node_38",
+        "graph_patch:grid_tri_83_dag_hard_103"
       ],
       "modified_vs_pr8": true,
       "modified_vs_main": true,
@@ -5482,6 +5516,7 @@
         "source_patch:MH_0136@node_3",
         "source_patch:MH_0001@node_36",
         "source_patch:MH_ORD_QUAD_DIV_SQUARE@node_38",
+        "graph_patch:grid_tri_83_dag_first_hard_64",
         "graph_patch:dag_first_hard_64_fix_lcm"
       ],
       "modified_vs_pr8": true,
